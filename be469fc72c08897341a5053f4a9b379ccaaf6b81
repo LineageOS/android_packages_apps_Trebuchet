@@ -16,6 +16,23 @@
       "message": "Why wasn\u0027t the original change picked instead?",
       "revId": "be469fc72c08897341a5053f4a9b379ccaaf6b81",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e560ec37_e2647c95",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-11-30T15:41:02Z",
+      "side": 1,
+      "message": "opening",
+      "revId": "be469fc72c08897341a5053f4a9b379ccaaf6b81",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
