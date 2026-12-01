@@ -15,4 +15,10 @@
 -->
 <resources>
     <string name="settings_edit_widgets_error">無法將小工具新增至主畫面</string>
+    <string name="title_show_google_app">顯示 Google 應用程式</string>
+    <string name="trust_apps_auth_manager">解鎖以管理已隱藏和受保護的應用程式</string>
+    <string name="trust_apps_auth_open_app">進行身份驗證以開啟 %1$s</string>
+    <string name="trust_apps_loading">正在載入\u2026</string>
+    <string name="trust_apps_no_lock_error">請設定安全鎖定畫面以限制應用程式存取</string>
+    <string name="trust_apps_info_hidden">已隱藏的應用程式及其小工具會在應用程式清單隱藏</string>
 </resources>
